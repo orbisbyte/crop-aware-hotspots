@@ -1,4 +1,7 @@
 # Crop-Aware Hotspots
+
+[Live demo](https://orbisbyte.github.io/crop-aware-hotspots/collection.html) · [Visual editor](https://orbisbyte.github.io/crop-aware-hotspots/editor.html)
+
 A free vanilla JavaScript plugin by **[OrbisByte](https://orbisbyte.co.uk/) and [Shehary.com](https://shehary.com/)**. Anchor a numbered pin to an object in a photograph. When a mobile crop hides that object, visitors can select its name to pan the photograph back to its pin.
 
 ## Try the reading room
