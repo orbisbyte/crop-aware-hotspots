@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Crop-aware hotspots · OrbisByte × Shehary</title><link rel="stylesheet" href="crop-hotspots.css"><link rel="stylesheet" href="demo.css"><link rel="stylesheet" href="editor.css"></head>
+<body><header><div class="top wrap"><span class="brand"><i class="mark" aria-hidden="true"></i>OrbisByte <span class="cross">×</span> Shehary</span><nav class="demo-nav"><a href="#install">Use the plugin</a><a class="editor-link" href="editor.html">Open visual editor</a></nav></div></header>
+<main class="wrap"><section class="intro"><h1>Crop-aware hotspots<span>.</span></h1><p>Switch frames and shift the crop. Each pin follows its object in the photograph.</p></section>
+<div class="workbench"><section class="viewer" aria-label="Interactive room preview">
+<div class="viewer-head"><h2>The reading room</h2><div class="switch" role="group" aria-label="Preview frame"><button type="button" id="desktop" aria-pressed="true">Desktop</button><button type="button" id="mobile" aria-pressed="false">Mobile</button></div></div>
+<div class="stage"><div id="frame" class="ch-frame"><picture><img id="room" src="assets/reading-room.webp" width="1536" height="1024" alt="Orange floor lamp, olive armchair, walnut side table and ceramic vase in a sunlit room"></picture></div></div>
+<div class="caption"><span id="frame-label">Desktop frame</span><span id="count">Loading photograph…</span></div></section>
+<aside class="inspector"><h2>Crop controls</h2><label for="pan"><span id="axis">Focal position</span><output id="value" for="pan">50%</output></label><input id="pan" type="range" min="0" max="100" value="50"><div class="ends"><span id="start">Top</span><span id="end">Bottom</span></div>
+<div class="source-label">Original photograph</div><div class="source-map" aria-hidden="true"><img src="assets/reading-room.webp" alt=""><div id="bounds"></div></div>
+<h3>Objects in this room</h3><div id="objects"></div></aside></div>
+<details id="install"><summary>Use the plugin on your website</summary><div class="install-body"><p><a href="collection.html">Explore the Bootstrap furniture collection</a></p><p>Include the two plugin files, wrap your existing image, and supply one point per object. Coordinates run from 0 to 1 across the original image.</p><pre><code>&lt;link rel="stylesheet" href="crop-hotspots.css"&gt;
+&lt;div id="scene" class="ch-frame"&gt;
+  &lt;img src="room.webp" alt="A furnished reading room"
+       style="display:block;width:100%;height:360px;object-fit:cover"&gt;
+&lt;/div&gt;
+&lt;div id="items"&gt;&lt;/div&gt;
+&lt;script src="crop-hotspots.js"&gt;&lt;/script&gt;
+&lt;script&gt;
+  new CropHotspots(document.querySelector('#scene'), {
+    list: document.querySelector('#items'),
+    items: [{
+      label: 'Dome lamp', x: 0.13, y: 0.19,
+      description: 'An orange metal floor lamp.'
+    }]
+  });
+&lt;/script&gt;</code></pre><a class="download" href="crop-hotspots.js" download>Download JavaScript</a> · <a class="download" href="crop-hotspots.css" download>Download stylesheet</a></div></details>
+</main><script src="crop-hotspots.js"></script><script src="demo.js"></script></body></html>

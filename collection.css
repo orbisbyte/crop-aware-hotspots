@@ -1,0 +1,38 @@
+:root {--ink:#27291f;--rust:#964521;--paper:#faf8f2;--line:#d8d3c6;--mast-height:64px;scroll-padding-top:calc(var(--mast-height) + 8px);scroll-behavior:auto}
+body {background:var(--paper);color:var(--ink);font-family:system-ui,sans-serif}
+a {color:inherit;text-underline-offset:4px}
+.skip-link:focus {position:fixed;top:5px;left:5px;z-index:1040;background:white;padding:8px}
+.mast {background:#2c3229;color:#fffaf0;border-bottom:1px solid #18251b}
+.mast nav {height:var(--mast-height)}
+.wordmark {display:flex;align-items:center;gap:11px;font:600 26px Georgia,serif;letter-spacing:-1px;text-decoration:none}
+.logo-mark {background:linear-gradient(to right,#d1a775 0 28%,transparent 28% 36%,#d1a775 36% 61%,transparent 61% 69%,#d1a775 69%);width:22px;height:21px;border-radius:12px 12px 1px 1px}
+.room-nav {display:inline-flex;align-items:center;min-height:44px;font-size:.93rem;text-decoration-color:#ba9b76}
+.cover {padding-block:clamp(40px,7vw,105px) clamp(32px,5vw,70px)}
+.kicker,.room-bar span {font:600 .78rem/1.5 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.kicker {margin-bottom:14px;color:var(--rust)}
+h1,h2,h3 {font-family:Georgia,serif;font-weight:400}
+h1 {font-size:clamp(52px,7.5vw,110px);line-height:1;letter-spacing:-.06em;margin:0}
+h1 span {color:var(--rust)}
+.lede {max-width:42ch;font-size:clamp(1rem,1.4vw,1.25rem);margin:0;color:#505045}
+.room-bar {border-top:2px solid var(--ink);padding:14px 0}
+.room-bar h2,.object-panel h3,.materials h2 {font-size:clamp(23px,2.4vw,34px);margin:0;letter-spacing:-.035em}
+.room-bar span {color:#615d4d}
+.room-photo {aspect-ratio:16/9;overflow:clip}
+.room-photo img {display:block;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.object-panel {background:#f2efe6;padding:clamp(18px,2.4vw,36px)}
+.object-panel h3 {margin:0 0 13px}
+.ch-row {padding:10px 8px}
+.ch-row[aria-current=true] {background:#f3e2ce}
+.materials {padding-block:clamp(45px,8vw,110px)}
+.materials p {font:400 clamp(20px,2.1vw,30px)/1.45 Georgia,serif;max-width:43ch;margin:0}
+footer {border-top:1px solid var(--line);padding:22px 0;font-size:.875rem}
+@media(max-width:600px){
+ :root{--mast-height:55px}
+ .container{--bs-gutter-x:36px}
+ .room-photo{aspect-ratio:3/4}
+ .object-panel{padding:12px 0 0;background:transparent}
+ .object-panel h3{font:600 .8rem/1.5 system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;margin:0 0 7px}
+ .room-bar{padding:9px 0}
+ .ch-row{min-height:44px}
+}
+@media(orientation:landscape) and (max-height:500px){:root{--mast-height:48px}.room-photo{max-height:calc(100svh - 95px)}}

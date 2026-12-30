@@ -1,0 +1,23 @@
+.ch-frame {position:relative;isolation:isolate}
+.ch-layer {position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.ch-measure {position:absolute;visibility:hidden;width:0;height:0}
+.ch-pin {box-sizing:border-box;position:absolute;translate:-50% -50%;pointer-events:auto;width:44px;height:44px;display:grid;place-items:center;border:0;background:transparent;color:#25231e;font:600 12px/1 ui-monospace,monospace;cursor:pointer;isolation:isolate}
+.ch-pin::before {content:"";position:absolute;inset:6px;border:1px solid #fff;border-radius:50%;background:#fff9ef;box-shadow:0 0 0 4px #24231b48,0 2px 8px #0004;z-index:-1}
+.ch-pin:hover::before,.ch-pin:focus-visible::before {background:#ffc097;box-shadow:0 0 0 4px #3e291e80}
+.ch-pin[hidden] {display:none}
+.ch-pin:focus-visible,.ch-row:focus-visible,.ch-close:focus-visible{outline:3px solid #174ca8;outline-offset:-2px}
+.ch-rows {display:grid;grid-template-columns:minmax(0,1fr)}
+.ch-row {display:flex;align-items:center;gap:12px;min-height:48px;border:0;border-top:1px solid #d8d6cd;background:transparent;color:inherit;text-align:left;font:inherit;cursor:pointer;padding:10px 3px}
+.ch-row:hover {background:#edede5}
+.ch-index {font:500 13px/1.2 ui-monospace,monospace;color:#635d51}
+.ch-name {min-width:0;overflow-wrap:anywhere;font-weight:600}
+.ch-state {flex:none;margin-left:auto;font:500 13px/1.4 system-ui,sans-serif;color:#436448}
+.ch-row[data-visible="false"] .ch-state {color:#835036}
+.ch-dialog {box-sizing:border-box;width:min(370px,calc(100% - 32px));border:1px solid #cbc8ba;border-radius:12px;padding:28px;background:#faf9f2;color:#25251f;font:16px/1.5 system-ui,sans-serif;box-shadow:0 20px 70px #0003}
+.ch-dialog::backdrop {background:#18191180}
+.ch-detail-title {overflow-wrap:anywhere;font:500 32px/1.1 Georgia,serif;margin:0}
+.ch-detail-text {overflow-wrap:anywhere;margin:14px 0 22px}
+.ch-close {background:#252820;color:white;border:0;border-radius:5px;font:inherit;padding:10px 20px;cursor:pointer}
+.ch-pin[data-revealed] {color:white;z-index:1}
+.ch-pin[data-revealed]::before {background:#773713;border:2px solid white;box-shadow:0 0 0 4px #48251066,0 2px 8px #0005}
+.ch-row[aria-current="true"] {background:#faf1e4;box-shadow:inset 3px 0 #773713;padding-left:9px}
